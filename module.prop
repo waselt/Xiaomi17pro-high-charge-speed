@@ -1,0 +1,6 @@
+id=charged
+name=充电加速
+version=v0.1.1
+versionCode=2
+author=deepseek和酷安@waselt
+description=事件驱动的充电加速模块：解除第三方 PPS 握手限制与人为限流，激进温控（可配置熔断），WebUI 控制，卸载即回滚。仅适配已实测节点的小米 17 Pro 同系列 HyperOS。
