@@ -19,6 +19,7 @@
 # 充电加速 (charged)
 
 事件驱动的 Magisk / KernelSU 充电加速模块，仅适配**已实测节点**的小米 17 Pro 同系列 HyperOS（xm_power / MCA 投票接口 + qcom-battery）。
+
 by deepseek 酷安@waselt
 
 ## 功能
